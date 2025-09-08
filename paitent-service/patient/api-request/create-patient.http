@@ -1,0 +1,4 @@
+### GET request to example server
+POST http://localhost:4000/api/patient
+content-type: application/json
+###
